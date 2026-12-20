@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subnet Health &amp; Incentive Auditor</title>
+<style>
+ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1020;color:#e8ecf8;margin:0;padding:24px}
+ h1{margin:0 0 4px} .sub{color:#9aa7c7;margin:0 0 20px}
+ .card{background:#141b33;border:1px solid #26325c;border-radius:14px;padding:18px 20px;margin:0 0 18px}
+ .card header{display:flex;justify-content:space-between;align-items:center}
+ .score{font-size:34px;font-weight:700} .score small{font-size:14px;color:#9aa7c7}
+ .meta{color:#9aa7c7;font-size:13px} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+ .bar-row{display:grid;grid-template-columns:190px 1fr 70px;gap:10px;align-items:center;margin:4px 0;font-size:13px}
+ .bar{background:#26325c;border-radius:6px;height:10px} .bar i{display:block;height:10px;border-radius:6px;background:#5eead4}
+ table{border-collapse:collapse;font-size:13px} td,th{border-bottom:1px solid #26325c;padding:3px 8px;text-align:left}
+ .sev{padding:1px 7px;border-radius:99px;font-size:11px;background:#334155}
+ .sev.critical,.sev.high{background:#7f1d1d} .sev.warn,.sev.medium{background:#713f12}
+ footer{color:#9aa7c7;font-size:13px;max-width:900px}
+</style></head><body>
+<h1>Subnet Health &amp; Incentive Auditor</h1>
+<p class="sub">Bittensor subnet incentive audit from public read-only data · generated 2026-12-20T14:30:07+00:00 ·
+no wallet, no API key, no transactions.</p>
+
+<section class="card">
+  <header><h2>SN8 · Vanta</h2>
+    <div class="score">62.2<small>/100 C</small></div></header>
+  <p class="meta">source live:https://api.taoswap.org netuid=8 · block 9764344
+     · commit-reveal True · coverage 100%</p>
+  <div class="bar-row"><span>validator decentralization</span><div class="bar"><i style="width:59.1%"></i></div><b>14.78/25</b></div><div class="bar-row"><span>miner activity</span><div class="bar"><i style="width:77.9%"></i></div><b>19.47/25</b></div><div class="bar-row"><span>weight independence</span><div class="bar"><i style="width:62.6%"></i></div><b>15.65/25</b></div><div class="bar-row"><span>emission distribution</span><div class="bar"><i style="width:20.7%"></i></div><b>3.11/15</b></div><div class="bar-row"><span>validator liveness</span><div class="bar"><i style="width:91.9%"></i></div><b>9.19/10</b></div>
+  <div class="grid">
+    <div><h3>Validator concentration</h3>
+      <p>13 validators · HHI(norm) 0.263 ·
+      effective 3.13 · nakamoto 2<br>
+      top1 46.8% · top3 87.3% · top10 99.5%</p></div>
+    <div><h3>Miner activity</h3>
+      <p>243 miners · earning 99 (41%) ·
+      likely dead 144 (59%) ·
+      new in immunity 0</p></div>
+    <div><h3>Emission</h3>
+      <p>360.0000 alpha · 13.297796 TAO ·
+      $2311.84<br>miner share 50% ·
+      owner 0% · miner gini 0.986 ·
+      top10 miners 100%</p></div>
+    <div><h3>Weight independence</h3>
+      <p>16 validators with weights ·
+      105 rewarded miners · median pair cosine
+      0.360796</p>
+      <table><tr><th>pair</th><th>cosine</th><th>L1</th><th>severity</th></tr><tr><td>1 ↔ 27</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>1 ↔ 31</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>1 ↔ 96</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>1 ↔ 111</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>1 ↔ 114</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>1 ↔ 168</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>27 ↔ 31</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>27 ↔ 96</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>27 ↔ 111</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>27 ↔ 114</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>27 ↔ 168</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>31 ↔ 96</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>31 ↔ 111</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>31 ↔ 114</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>31 ↔ 168</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>96 ↔ 111</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>96 ↔ 114</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>96 ↔ 168</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>111 ↔ 114</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>111 ↔ 168</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>114 ↔ 168</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>12 ↔ 222</td><td>1.0000</td><td>0.0018</td><td>critical</td></tr></table></div>
+  </div>
+  <h3>Alerts</h3><ul class="alerts"><li><span class="sev high">high</span> 7 validators (44% of voters) submit near-identical weight vectors [1, 27, 31, 96, 111, 114, 168] — shared scoring source, subnet-published weights, or copying; investigate, not proof</li><li><span class="sev high">high</span> 2 validators (12% of voters) submit near-identical weight vectors [12, 222] — shared scoring source, subnet-published weights, or copying; investigate, not proof</li><li><span class="sev warn">warn</span> Validator stake concentrated (normalized HHI 0.263)</li><li><span class="sev warn">warn</span> Only 2 validator(s) control &gt;50% of stake</li><li><span class="sev warn">warn</span> Top validator holds 46.8% of validator stake</li><li><span class="sev warn">warn</span> 59% of miners look dead/inactive</li><li><span class="sev warn">warn</span> Top 10 miners take 100% of miner emission</li><li><span class="sev warn">warn</span> 1 validator(s) stale beyond 4 tempos</li></ul>
+</section>
+<section class="card">
+  <header><h2>SN120 · Affine</h2>
+    <div class="score">58.9<small>/100 C</small></div></header>
+  <p class="meta">source live:https://api.taoswap.org netuid=120 · block 9764354
+     · commit-reveal False · coverage 100%</p>
+  <div class="bar-row"><span>validator decentralization</span><div class="bar"><i style="width:3.8%"></i></div><b>0.94/25</b></div><div class="bar-row"><span>miner activity</span><div class="bar"><i style="width:91.0%"></i></div><b>22.75/25</b></div><div class="bar-row"><span>weight independence</span><div class="bar"><i style="width:100.0%"></i></div><b>25.0/25</b></div><div class="bar-row"><span>emission distribution</span><div class="bar"><i style="width:48.2%"></i></div><b>7.23/15</b></div><div class="bar-row"><span>validator liveness</span><div class="bar"><i style="width:30.0%"></i></div><b>3.0/10</b></div>
+  <div class="grid">
+    <div><h3>Validator concentration</h3>
+      <p>1 validators · HHI(norm) 1.000 ·
+      effective 1.0 · nakamoto 1<br>
+      top1 100.0% · top3 100.0% · top10 100.0%</p></div>
+    <div><h3>Miner activity</h3>
+      <p>999 miners · earning 620 (62%) ·
+      likely dead 360 (36%) ·
+      new in immunity 19</p></div>
+    <div><h3>Emission</h3>
+      <p>359.9948 alpha · 15.088492 TAO ·
+      $2623.15<br>miner share 93% ·
+      owner 7% · miner gini 0.831 ·
+      top10 miners 25%</p></div>
+    <div><h3>Weight independence</h3>
+      <p>2 validators with weights ·
+      26 rewarded miners · median pair cosine
+      0.0</p>
+      <table><tr><th>pair</th><th>cosine</th><th>L1</th><th>severity</th></tr><tr><td colspan="4">No flagged pairs.</td></tr></table></div>
+  </div>
+  <h3>Alerts</h3><ul class="alerts"><li><span class="sev critical">critical</span> Validator stake highly concentrated (normalized HHI 1.000)</li><li><span class="sev warn">warn</span> Top validator holds 100.0% of validator stake</li><li><span class="sev warn">warn</span> Mean validator vtrust 0.000</li></ul>
+</section>
+<section class="card">
+  <header><h2>SN64 · Chutes</h2>
+    <div class="score">42.6<small>/100 D</small></div></header>
+  <p class="meta">source live:https://api.taoswap.org netuid=64 · block 9764324
+     · commit-reveal False · coverage 100%</p>
+  <div class="bar-row"><span>validator decentralization</span><div class="bar"><i style="width:66.1%"></i></div><b>16.53/25</b></div><div class="bar-row"><span>miner activity</span><div class="bar"><i style="width:27.0%"></i></div><b>6.74/25</b></div><div class="bar-row"><span>weight independence</span><div class="bar"><i style="width:8.9%"></i></div><b>2.23/25</b></div><div class="bar-row"><span>emission distribution</span><div class="bar"><i style="width:52.0%"></i></div><b>7.8/15</b></div><div class="bar-row"><span>validator liveness</span><div class="bar"><i style="width:92.9%"></i></div><b>9.29/10</b></div>
+  <div class="grid">
+    <div><h3>Validator concentration</h3>
+      <p>14 validators · HHI(norm) 0.163 ·
+      effective 4.5 · nakamoto 2<br>
+      top1 28.5% · top3 78.7% · top10 99.5%</p></div>
+    <div><h3>Miner activity</h3>
+      <p>242 miners · earning 14 (6%) ·
+      likely dead 228 (94%) ·
+      new in immunity 0</p></div>
+    <div><h3>Emission</h3>
+      <p>295.2016 alpha · 15.841621 TAO ·
+      $2754.08<br>miner share 50% ·
+      owner 12% · miner gini 0.320 ·
+      top10 miners 90%</p></div>
+    <div><h3>Weight independence</h3>
+      <p>14 validators with weights ·
+      15 rewarded miners · median pair cosine
+      1.0</p>
+      <table><tr><th>pair</th><th>cosine</th><th>L1</th><th>severity</th></tr><tr><td>1 ↔ 6</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>1 ↔ 46</td><td>1.0000</td><td>0.0003</td><td>critical</td></tr><tr><td>1 ↔ 59</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>1 ↔ 61</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>1 ↔ 71</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>1 ↔ 84</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>1 ↔ 147</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>1 ↔ 158</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>1 ↔ 220</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>1 ↔ 225</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>1 ↔ 234</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>1 ↔ 252</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>6 ↔ 46</td><td>1.0000</td><td>0.0003</td><td>critical</td></tr><tr><td>6 ↔ 59</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>6 ↔ 61</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>6 ↔ 71</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>6 ↔ 84</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>6 ↔ 147</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>6 ↔ 158</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>6 ↔ 220</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>6 ↔ 225</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>6 ↔ 234</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>6 ↔ 252</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>46 ↔ 59</td><td>1.0000</td><td>0.0003</td><td>critical</td></tr><tr><td>46 ↔ 61</td><td>1.0000</td><td>0.0003</td><td>critical</td></tr><tr><td>46 ↔ 71</td><td>1.0000</td><td>0.0003</td><td>critical</td></tr><tr><td>46 ↔ 84</td><td>1.0000</td><td>0.0002</td><td>critical</td></tr><tr><td>46 ↔ 147</td><td>1.0000</td><td>0.0003</td><td>critical</td></tr><tr><td>46 ↔ 158</td><td>1.0000</td><td>0.0003</td><td>critical</td></tr><tr><td>46 ↔ 220</td><td>1.0000</td><td>0.0003</td><td>critical</td></tr><tr><td>46 ↔ 225</td><td>1.0000</td><td>0.0003</td><td>critical</td></tr><tr><td>46 ↔ 234</td><td>1.0000</td><td>0.0003</td><td>critical</td></tr><tr><td>46 ↔ 252</td><td>1.0000</td><td>0.0003</td><td>critical</td></tr><tr><td>59 ↔ 61</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>59 ↔ 71</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>59 ↔ 84</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>59 ↔ 147</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>59 ↔ 158</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>59 ↔ 220</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>59 ↔ 225</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>59 ↔ 234</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>59 ↔ 252</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>61 ↔ 71</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>61 ↔ 84</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>61 ↔ 147</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>61 ↔ 158</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>61 ↔ 220</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>61 ↔ 225</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>61 ↔ 234</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>61 ↔ 252</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>71 ↔ 84</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>71 ↔ 147</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>71 ↔ 158</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>71 ↔ 220</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>71 ↔ 225</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>71 ↔ 234</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>71 ↔ 252</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>84 ↔ 147</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>84 ↔ 158</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>84 ↔ 220</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>84 ↔ 225</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>84 ↔ 234</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>84 ↔ 252</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>147 ↔ 158</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>147 ↔ 220</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>147 ↔ 225</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>147 ↔ 234</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>147 ↔ 252</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>158 ↔ 220</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>158 ↔ 225</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>158 ↔ 234</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>158 ↔ 252</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>220 ↔ 225</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>220 ↔ 234</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>220 ↔ 252</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>225 ↔ 234</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>225 ↔ 252</td><td>1.0000</td><td>0.0001</td><td>critical</td></tr><tr><td>234 ↔ 252</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr></table></div>
+  </div>
+  <h3>Alerts</h3><ul class="alerts"><li><span class="sev critical">critical</span> 94% of miners look dead/inactive</li><li><span class="sev critical">critical</span> 13 validators (93% of voters) submit near-identical weight vectors [1, 6, 46, 59, 61, 71, 84, 147, 158, 220, 225, 234]... — shared scoring source, subnet-published weights, or copying; investigate, not proof</li><li><span class="sev warn">warn</span> Only 2 validator(s) control &gt;50% of stake</li><li><span class="sev warn">warn</span> Only 6% of miners earn incentive/emission</li><li><span class="sev warn">warn</span> Top 10 miners take 90% of miner emission</li><li><span class="sev warn">warn</span> 1 validator(s) stale beyond 4 tempos</li><li><span class="sev warn">warn</span> Health score 42.6 (D)</li></ul>
+</section>
+<section class="card">
+  <header><h2>SN1 · Apex</h2>
+    <div class="score">41.3<small>/100 D</small></div></header>
+  <p class="meta">source live:https://api.taoswap.org netuid=1 · block 9764304
+     · commit-reveal True · coverage 100%</p>
+  <div class="bar-row"><span>validator decentralization</span><div class="bar"><i style="width:33.2%"></i></div><b>8.29/25</b></div><div class="bar-row"><span>miner activity</span><div class="bar"><i style="width:12.0%"></i></div><b>3.01/25</b></div><div class="bar-row"><span>weight independence</span><div class="bar"><i style="width:50.7%"></i></div><b>12.67/25</b></div><div class="bar-row"><span>emission distribution</span><div class="bar"><i style="width:62.6%"></i></div><b>9.39/15</b></div><div class="bar-row"><span>validator liveness</span><div class="bar"><i style="width:79.8%"></i></div><b>7.98/10</b></div>
+  <div class="grid">
+    <div><h3>Validator concentration</h3>
+      <p>10 validators · HHI(norm) 0.580 ·
+      effective 1.61 · nakamoto 1<br>
+      top1 77.8% · top3 95.6% · top10 100.0%</p></div>
+    <div><h3>Miner activity</h3>
+      <p>245 miners · earning 3 (1%) ·
+      likely dead 242 (99%) ·
+      new in immunity 0</p></div>
+    <div><h3>Emission</h3>
+      <p>59.6088 alpha · 0.290058 TAO ·
+      $50.43<br>miner share 32% ·
+      owner 0% · miner gini 0.148 ·
+      top10 miners 100%</p></div>
+    <div><h3>Weight independence</h3>
+      <p>9 validators with weights ·
+      7 rewarded miners · median pair cosine
+      0.999901</p>
+      <table><tr><th>pair</th><th>cosine</th><th>L1</th><th>severity</th></tr><tr><td>30 ↔ 52</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>138 ↔ 203</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>138 ↔ 226</td><td>1.0000</td><td>0.0007</td><td>critical</td></tr><tr><td>138 ↔ 252</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>203 ↔ 226</td><td>1.0000</td><td>0.0007</td><td>critical</td></tr><tr><td>203 ↔ 252</td><td>1.0000</td><td>0.0000</td><td>critical</td></tr><tr><td>226 ↔ 252</td><td>1.0000</td><td>0.0007</td><td>critical</td></tr><tr><td>226 ↔ 253</td><td>1.0000</td><td>0.0007</td><td>critical</td></tr><tr><td>138 ↔ 253</td><td>1.0000</td><td>0.0014</td><td>critical</td></tr><tr><td>203 ↔ 253</td><td>1.0000</td><td>0.0014</td><td>critical</td></tr><tr><td>252 ↔ 253</td><td>1.0000</td><td>0.0014</td><td>critical</td></tr></table></div>
+  </div>
+  <h3>Alerts</h3><ul class="alerts"><li><span class="sev critical">critical</span> Validator stake highly concentrated (normalized HHI 0.580)</li><li><span class="sev critical">critical</span> 99% of miners look dead/inactive</li><li><span class="sev critical">critical</span> 5 validators (56% of voters) submit near-identical weight vectors [138, 203, 226, 252, 253] — shared scoring source, subnet-published weights, or copying; investigate, not proof</li><li><span class="sev high">high</span> 2 validators (22% of voters) submit near-identical weight vectors [30, 52] — shared scoring source, subnet-published weights, or copying; investigate, not proof</li><li><span class="sev warn">warn</span> Only 1 validator(s) control &gt;50% of stake</li><li><span class="sev warn">warn</span> Top validator holds 77.8% of validator stake</li><li><span class="sev warn">warn</span> Only 1% of miners earn incentive/emission</li><li><span class="sev warn">warn</span> Mean validator vtrust 0.797</li><li><span class="sev warn">warn</span> 2 validator(s) stale beyond 4 tempos</li><li><span class="sev warn">warn</span> Health score 41.3 (D)</li></ul>
+</section>
+<footer><b>How to read this:</b> health is a transparent weighted score (components above).
+Weight-copying flags require near-identical relative shares beyond consensus convergence —
+similarity alone is not proof of copying, especially where few miners earn.
+“Likely dead” miners are a triage list (zero emission + stale/no axon, immunity excluded),
+not a verdict. Audit aid only, not investment advice.</footer>
+</body></html>
