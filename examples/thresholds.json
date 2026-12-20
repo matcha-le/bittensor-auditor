@@ -1,0 +1,15 @@
+{
+  "thresholds": {
+    "hhi_normalized_warn": 0.25,
+    "hhi_normalized_critical": 0.45,
+    "nakamoto_warn": 3,
+    "top1_share_warn": 0.34,
+    "dead_ratio_warn": 0.5,
+    "dead_ratio_critical": 0.8,
+    "earning_ratio_warn": 0.1,
+    "owner_share_warn": 0.34,
+    "miner_top10_share_warn": 0.9,
+    "mean_vtrust_warn": 0.8,
+    "health_score_warn": 55
+  }
+}
